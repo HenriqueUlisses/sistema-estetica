@@ -1,0 +1,10 @@
+# Macro-level ignores (cada subprojeto tem seu próprio .gitignore)
+.DS_Store
+.vscode/
+.idea/
+
+# Diretório experimental fora do escopo do projeto principal
+next-app/
+
+# Memórias de sessão do Copilot
+.copilot/
